@@ -1,0 +1,40 @@
+{
+  "name": "example-dealer",
+  "version": "0.3.0",
+  "private": true,
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix",
+    "typecheck": "next typegen && tsc --noEmit"
+  },
+  "dependencies": {
+    "@cloudflare/stream-react": "^1.9.3",
+    "@dealerzone/libs": "^0.3.201",
+    "@headlessui/react": "^2.2.10",
+    "@heroicons/react": "^2.2.0",
+    "next": "^16.2.6",
+    "nextjs-toploader": "^3.9.17",
+    "photoswipe": "^5.4.4",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-photoswipe-gallery": "^3.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.11",
+    "@tailwindcss/postcss": "^4.3.0",
+    "@tailwindcss/typography": "^0.5.19",
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.1",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,9 @@
+prefix_rule(
+    pattern = ["npm", ["install", "update", "outdated"]],
+    decision = "allow",
+)
+
+prefix_rule(
+    pattern = ["npm", "run", ["dev", "build", "lint", "lint:fix", "typecheck"]],
+    decision = "allow",
+)
